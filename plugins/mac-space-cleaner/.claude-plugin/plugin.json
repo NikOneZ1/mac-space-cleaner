@@ -1,0 +1,12 @@
+{
+  "name": "mac-space-cleaner",
+  "description": "Safely free up disk space on macOS. Scans caches, developer & AI-model caches, Trash, Xcode build data, Docker, and leftover data from uninstalled apps, then deletes only what you approve.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nikita Verba"
+  },
+  "homepage": "https://github.com/NikOneZ1/mac-space-cleaner",
+  "repository": "https://github.com/NikOneZ1/mac-space-cleaner",
+  "license": "MIT",
+  "keywords": ["macos", "disk", "cleanup", "storage", "cache", "free-space"]
+}
